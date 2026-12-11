@@ -83,6 +83,7 @@ Because of the symmetry of the tee, when power enters the auxiliary arm and the 
 
 ## Calculation
 <img width="232" height="196" alt="image" src="https://github.com/user-attachments/assets/1520734a-afcc-4186-b520-a39d132f6987" />
+<img width="215" height="86" alt="image" src="https://github.com/user-attachments/assets/cc1c4810-3829-41e6-8476-0a80453c13e4" />
 
 ---
 
