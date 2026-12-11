@@ -52,8 +52,37 @@ Because of the symmetry of the tee, when power enters the auxiliary arm and the 
 ---
 
 ## Observation
+### Operating Parameters
 
-*(Include your own table relevant to the experiment.)*
+* **Resonant Frequency:** `9.45 GHz`
+* **Signal Source:** Reflex Klystron (1 kHz Square-Wave Modulated)
+* **Reference Attenuator Setting (A₁):** `38.2 dB`
+
+### Table 1: Power Division & Coupling Characteristics (Input at H-Arm, Port 3)
+
+| Input Port | Output Port | Terminated Port | Attenuator Reading A₂ (dB) | Power Received P_out (dB) | Coupling Factor (A₁ - A₂) (dB) | Theoretical Value (dB) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Port 3 (H-arm)** | Port 1 (Collinear 1) | Port 2 (Matched Load) | 35.0 | -3.2 | 3.2 | 3.0 |
+| **Port 3 (H-arm)** | Port 2 (Collinear 2) | Port 1 (Matched Load) | 35.1 | -3.1 | 3.1 | 3.0 |
+
+### Table 2: Transmission and Cross-Coupling Measurements
+
+| Input Port | Output Port | Terminated Port | Attenuator Reading A₂ (dB) | Power Received P_out (dB) | Coupling / Loss (A₁ - A₂) (dB) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **Port 1** | Port 2 | Port 3 (Matched Load) | 35.9 | -2.3 | 2.3 |
+| **Port 1** | Port 3 (H-arm) | Port 2 (Matched Load) | 35.0 | -3.2 | 3.2 |
+| **Port 2** | Port 3 (H-arm) | Port 1 (Matched Load) | 35.1 | -3.1 | 3.1 |
+
+### Table 3: Port VSWR Measurements
+
+| Port Under Test | Terminated Ports | V_max (V) | V_min (V) | Measured VSWR |
+| :---: | :---: | :---: | :---: | :---: |
+| **Port 1 (Collinear Arm 1)** | Ports 2 & 3 (Matched Loads) | 1.46 | 1.00 | 1.46 |
+| **Port 2 (Collinear Arm 2)** | Ports 1 & 3 (Matched Loads) | 1.44 | 1.00 | 1.44 |
+| **Port 3 (H-Plane Arm)** | Ports 1 & 2 (Matched Loads) | 1.79 | 1.00 | 1.79 |
+
+## Calculation
+<img width="232" height="196" alt="image" src="https://github.com/user-attachments/assets/1520734a-afcc-4186-b520-a39d132f6987" />
 
 ---
 
